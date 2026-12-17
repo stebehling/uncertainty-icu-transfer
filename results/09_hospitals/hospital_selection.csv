@@ -1,0 +1,9 @@
+quantity,value
+hospitals_in_cohort,205
+hospitals_with_min_stays,44
+hospitals_analysed,41
+stays_in_cohort,66934
+stays_in_hospitals_with_min_stays,42457
+stays_in_analysed_hospitals,40765
+min_stays,500
+min_deaths,30

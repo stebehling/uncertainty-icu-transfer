@@ -1,0 +1,5 @@
+figure,element,item,value,unit,note
+Supplementary Figure 8,text,external cohort per 350 patients: misclassified,72,patients of 350,"about 57 false alarms, about 15 missed deaths"
+Supplementary Figure 8,text,deferred 20 %: misclassified among the deferred,49,patients of 72 misclassified,"49 false alarms, 0 missed deaths"
+Supplementary Figure 8,text,remaining 80 %: misclassified among the remaining,23,patients of 72 misclassified,"15 missed deaths, 8 false alarms"
+Supplementary Figure 8,text,share of all misclassifications among the deferred 20 %,67,%,unrounded 67.9 %

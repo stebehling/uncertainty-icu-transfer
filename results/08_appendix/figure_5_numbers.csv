@@ -1,0 +1,34 @@
+figure,element,item,value,unit,note
+Figure 5,ranking bar,decile 1 (highest entropy first),0.655,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 2 (highest entropy first),0.5062,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 3 (highest entropy first),0.3557,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 4 (highest entropy first),0.2428,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 5 (highest entropy first),0.1664,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 6 (highest entropy first),0.1162,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 7 (highest entropy first),0.0823,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 8 (highest entropy first),0.0589,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 9 (highest entropy first),0.0423,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 10 (highest entropy first),0.0299,mean predictive entropy,"mean over GRU, LSTM, Transformer (ten seeds each)"
+Figure 5,ranking bar,decile 1 (highest entropy first),31.5,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 2 (highest entropy first),36.43,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 3 (highest entropy first),16.06,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 4 (highest entropy first),4.66,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 5 (highest entropy first),3.39,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 6 (highest entropy first),2.55,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 7 (highest entropy first),1.95,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 8 (highest entropy first),1.51,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 9 (highest entropy first),1.13,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,ranking bar,decile 10 (highest entropy first),0.83,"share of all misclassifications, %","unrounded; the figure shows the shares rounded by largest remainder (31, 36, 16, 5, 3, 3, 2, 2, 1, 1 %)"
+Figure 5,text,external cohort: misclassified per 100 patients,21,patients of 100,about 21 of 100
+Figure 5,text,deferral of the 20 % most uncertain: misclassified among the deferred,14,patients of 21 misclassified,about 14 of 21
+Figure 5,text,80 % remaining: misclassified among the remaining,7,patients of 21 misclassified,about 7 of 21
+Figure 5,text,error rate among the remaining 80 %,7-10,%,compared with 19-22 % across all patients
+Figure 5,per family,GRU: false alarms among the reviewed errors,99.5,%,
+Figure 5,per family,LSTM: false alarms among the reviewed errors,100.0,%,
+Figure 5,per family,Transformer: false alarms among the reviewed errors,99.5,%,
+Figure 5,per family,GRU: missed deaths among the remaining errors,80.1,%,
+Figure 5,per family,LSTM: missed deaths among the remaining errors,63.6,%,
+Figure 5,per family,Transformer: missed deaths among the remaining errors,54.3,%,
+Figure 5,per family,GRU: error rate all / kept 80 %,19.1 / 6.9,%,
+Figure 5,per family,LSTM: error rate all / kept 80 %,20.8 / 8.3,%,
+Figure 5,per family,Transformer: error rate all / kept 80 %,21.9 / 9.9,%,

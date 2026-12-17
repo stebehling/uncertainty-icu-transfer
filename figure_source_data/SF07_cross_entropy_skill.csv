@@ -1,0 +1,69 @@
+figure,panel,row,col,panel_title,xlabel,ylabel,element,series,point,x,y,x_low,x_high,y_low,y_high,width,height,text
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,0.0,0.2836444,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.0,0.2879785,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,0.0,0.29266040000000004,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.0,0.2864986,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,0.0,0.29197460000000003,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.0,0.2873441,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,0.0,0.2828707,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.0,0.2957184,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,0.0,0.2832185,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.0,0.2859268,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,0.0,0.2835554,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.0,0.2863078,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,0.0,0.2969072,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.0,0.301275,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,1.0,0.2863078,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.09,0.2868838236,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,1.0,0.2864986,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.09,0.28784084719999997,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,1.0,0.2873441,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.09,0.28879787079999997,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,0,1.0,0.2879785,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),line,,1,1.09,0.28975489439999996,,,,,,,
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),text_data,,0,1.11,0.2859268,,,,,,,LSTM+SN
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),text_data,,0,1.11,0.2868838236,,,,,,,LSTM+SN/res
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),text_data,,0,1.11,0.28784084719999997,,,,,,,GRU+SN
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),text_data,,0,1.11,0.28879787079999997,,,,,,,GRU+SN/res
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),text_data,,0,1.11,0.28975489439999996,,,,,,,GRU
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),text_data,,0,1.11,0.2957184,,,,,,,LSTM
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),text_data,,0,1.11,0.301275,,,,,,,Transformer
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),xtick,,0,0,,,,,,,,"MIMIC-IV
+internal test"
+SF07_cross_entropy_skill,0,0,0,Cross-entropy as measured,,cross-entropy (nats),xtick,,1,1,,,,,,,,"eICU-CRD
+external test"
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,0.0,0.292273,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.0,0.165635,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,0.0,0.26977700000000004,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.0,0.169922,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,0.0,0.271489,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.0,0.16747399999999998,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,0.0,0.29420499999999994,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.0,0.143209,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,0.0,0.29333699999999996,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.0,0.17157899999999998,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,0.0,0.29249499999999995,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.0,0.170478,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,0.0,0.25918199999999997,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.0,0.127111,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,1.0,0.16747399999999998,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.09,0.174323888,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,1.0,0.169922,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.09,0.18301277600000002,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,1.0,0.170478,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.09,0.19170166400000002,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,1.0,0.17157899999999998,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.09,0.20039055200000003,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,0,0.0,0.0,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),line,,1,1.0,0.0,,,,,,,
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),text_data,,0,1.11,0.127111,,,,,,,Transformer
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),text_data,,0,1.11,0.143209,,,,,,,LSTM
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),text_data,,0,1.11,0.165635,,,,,,,GRU
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),text_data,,0,1.11,0.174323888,,,,,,,GRU+SN/res
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),text_data,,0,1.11,0.18301277600000002,,,,,,,GRU+SN
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),text_data,,0,1.11,0.19170166400000002,,,,,,,LSTM+SN/res
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),text_data,,0,1.11,0.20039055200000003,,,,,,,LSTM+SN
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),xtick,,0,0,,,,,,,,"MIMIC-IV
+internal test"
+SF07_cross_entropy_skill,1,0,1,Cross-entropy as skill over the prevalence baseline,,skill = 1 − CE / H(prevalence),xtick,,1,1,,,,,,,,"eICU-CRD
+external test"

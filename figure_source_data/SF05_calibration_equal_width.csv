@@ -1,0 +1,199 @@
+figure,panel,row,col,panel_title,xlabel,ylabel,element,series,point,x,y,x_low,x_high,y_low,y_high,width,height,text
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.05,0.04107767638613465,,,0.03602336698590418,0.046812519278243384,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.15000000000000002,0.2059987049083602,,,0.18051561339256286,0.2340563620809813,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.25,0.33150995607404715,,,0.2894518108003739,0.3763964744088649,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.35000000000000003,0.44471597809887947,,,0.3850900588472705,0.5059109593259967,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.45,0.525279667163703,,,0.45273324394521175,0.5965984113113094,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.55,0.634610008814917,,,0.5465047379435798,0.7138738612151238,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.6500000000000001,0.7500635896831175,,,0.6533310606876175,0.8259552234805515,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.75,0.8846544173115951,,,0.7823491241262351,0.9408290111623859,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.8500000000000001,0.8887967488847458,,,0.759695509769931,0.9506240004681514,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",errorbar,,0,0.95,0.8479498850822381,,,0.5899684371027046,0.9532561937545527,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",line,,0,0.0,0.0,,,,,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",line,,1,1.0,1.0,,,,,,,
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.05,0.04107767638613465,,,,,,,5.2k
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.15000000000000002,0.2059987049083602,,,,,,,875
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.25,0.33150995607404715,,,,,,,453
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.35000000000000003,0.44471597809887947,,,,,,,259
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.45,0.525279667163703,,,,,,,184
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.55,0.634610008814917,,,,,,,124
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.6500000000000001,0.7500635896831175,,,,,,,96
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.75,0.8846544173115951,,,,,,,62
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.8500000000000001,0.8887967488847458,,,,,,,42
+SF05_calibration_equal_width,0,0,0,In-domain (MIMIC-IV test),,"GRU
+observed mortality",text_data,,0,0.95,0.8479498850822381,,,,,,,15
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.05,0.04918554738682339,,,0.047318196022402434,0.05112283559041765,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.15000000000000002,0.16541429795273693,,,0.15723113003026848,0.173934828027891,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.25,0.24203153849452752,,,0.2282325360545717,0.25638603537773713,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.35000000000000003,0.32405050235325594,,,0.3044753768296396,0.34425685262973765,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.45,0.403050699385223,,,0.37699910257733726,0.4296504854711326,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.55,0.48688687196196645,,,0.4542481889300804,0.5196098473001072,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.6500000000000001,0.5551064953957965,,,0.5163124012180929,0.5932250353776697,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.75,0.6253046144074293,,,0.5816212149590487,0.6670046140533318,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.8500000000000001,0.7083359554632291,,,0.6620811732770268,0.7505629270922229,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,errorbar,,0,0.95,0.873845207904934,,,0.809887276249772,0.9177853000071703,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,line,,0,0.0,0.0,,,,,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,line,,1,1.0,1.0,,,,,,,
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.05,0.04918554738682339,,,,,,,49.6k
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.15000000000000002,0.16541429795273693,,,,,,,7.7k
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.25,0.24203153849452752,,,,,,,3.6k
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.35000000000000003,0.32405050235325594,,,,,,,2.1k
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.45,0.403050699385223,,,,,,,1.3k
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.55,0.48688687196196645,,,,,,,906
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.6500000000000001,0.5551064953957965,,,,,,,645
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.75,0.6253046144074293,,,,,,,495
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.8500000000000001,0.7083359554632291,,,,,,,410
+SF05_calibration_equal_width,1,0,1,Transfer (eICU-CRD),,,text_data,,0,0.95,0.873845207904934,,,,,,,150
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.05,0.03892181614758609,,,0.03391649564989951,0.04463539361641469,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.15000000000000002,0.18337838446322133,,,0.15943388986569804,0.21002429356339167,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.25,0.29234248970644383,,,0.2533047408588133,0.3346830939389272,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.35000000000000003,0.391932747678032,,,0.3383856230658396,0.44821923086513527,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.45,0.4899605257810893,,,0.4229433416098557,0.5572027040226628,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.55,0.5788198074595422,,,0.4955980017785494,0.6577621434057563,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.6500000000000001,0.7302428236295405,,,0.6342962009469176,0.8078580142780162,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.75,0.8339650344920931,,,0.7259021011729127,0.9029341195750705,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.8500000000000001,0.8344942540158329,,,0.7094779512977938,0.9115174516111155,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",errorbar,,0,0.95,0.864903114659923,,,0.7312096512907293,0.9360137153346155,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",line,,0,0.0,0.0,,,,,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",line,,1,1.0,1.0,,,,,,,
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.05,0.03892181614758609,,,,,,,5.0k
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.15000000000000002,0.18337838446322133,,,,,,,900
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.25,0.29234248970644383,,,,,,,484
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.35000000000000003,0.391932747678032,,,,,,,303
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.45,0.4899605257810893,,,,,,,210
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.55,0.5788198074595422,,,,,,,139
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.6500000000000001,0.7302428236295405,,,,,,,96
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.75,0.8339650344920931,,,,,,,65
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.8500000000000001,0.8344942540158329,,,,,,,51
+SF05_calibration_equal_width,2,1,0,,,"LSTM
+observed mortality",text_data,,0,0.95,0.864903114659923,,,,,,,45
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.05,0.04757356567793158,,,0.045706673613260945,0.04951290844941404,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.15000000000000002,0.14588452127687324,,,0.13816131449537847,0.1539620855991255,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.25,0.21711140431747009,,,0.2043224426725001,0.2304691299337184,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.35000000000000003,0.29188474191677444,,,0.27400351811751733,0.3104333205364573,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.45,0.3690257904820817,,,0.34596304654252497,0.39269977408038226,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.55,0.4512069148667323,,,0.421679513482735,0.48107971170150876,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.6500000000000001,0.5223465023781195,,,0.48609198353552935,0.5583607936730911,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.75,0.5760145781742902,,,0.53289472498056,0.6179928983390106,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.8500000000000001,0.6306276968916196,,,0.5862290068964203,0.6728605502695356,,,
+SF05_calibration_equal_width,3,1,1,,,,errorbar,,0,0.95,0.7377861469414005,,,0.6918227585282088,0.7788136345289759,,,
+SF05_calibration_equal_width,3,1,1,,,,line,,0,0.0,0.0,,,,,,,
+SF05_calibration_equal_width,3,1,1,,,,line,,1,1.0,1.0,,,,,,,
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.05,0.04757356567793158,,,,,,,48.0k
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.15000000000000002,0.14588452127687324,,,,,,,7.7k
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.25,0.21711140431747009,,,,,,,3.9k
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.35000000000000003,0.29188474191677444,,,,,,,2.4k
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.45,0.3690257904820817,,,,,,,1.6k
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.55,0.4512069148667323,,,,,,,1.1k
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.6500000000000001,0.5223465023781195,,,,,,,731
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.75,0.5760145781742902,,,,,,,516
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.8500000000000001,0.6306276968916196,,,,,,,479
+SF05_calibration_equal_width,3,1,1,,,,text_data,,0,0.95,0.7377861469414005,,,,,,,410
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.05,0.04354667509951316,,,0.03828998282019493,0.049496730574495836,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.15000000000000002,0.19098424678349493,,,0.16438058049896123,0.22077043235028349,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.25,0.2625464595092561,,,0.22249781274787067,0.3069132724478008,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.35000000000000003,0.36042405583395853,,,0.3076688584069807,0.4166033160028122,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.45,0.4357335443568725,,,0.3713309529076807,0.5020928305594763,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.55,0.5228756551717215,,,0.4511981121613071,0.5931078408491098,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.6500000000000001,0.6230754220141772,,,0.54239436618655,0.6966257471730819,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.75,0.6935909181924981,,,0.605821097854499,0.768162367761903,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.8500000000000001,0.721267095467838,,,0.6000070651949527,0.8146405507018024,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",errorbar,,0,0.95,0.8670384399551065,,,0.4471891610402224,0.9517773593687193,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",line,,0,0.0,0.0,,,,,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",line,,1,1.0,1.0,,,,,,,
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.05,0.04354667509951316,,,,,,,5.1k
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.15000000000000002,0.19098424678349493,,,,,,,744
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.25,0.2625464595092561,,,,,,,416
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.35000000000000003,0.36042405583395853,,,,,,,296
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.45,0.4357335443568725,,,,,,,221
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.55,0.5228756551717215,,,,,,,186
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.6500000000000001,0.6230754220141772,,,,,,,151
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.75,0.6935909181924981,,,,,,,127
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.8500000000000001,0.721267095467838,,,,,,,73
+SF05_calibration_equal_width,4,2,0,,predicted probability (equal-width bins),"Transformer
+observed mortality",text_data,,0,0.95,0.8670384399551065,,,,,,,11
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.05,0.049350000809818065,,,0.04744735518295567,0.051325185983326124,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.15000000000000002,0.14916512545260963,,,0.14080524907106767,0.1579300444043258,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.25,0.20731387047888122,,,0.19441718528612362,0.22082977038363555,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.35000000000000003,0.263052921335394,,,0.24623630334547175,0.28057905197839395,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.45,0.3197353980183058,,,0.29908989347924486,0.3410997861875348,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.55,0.3707172649876119,,,0.346365272970273,0.3957031899051941,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.6500000000000001,0.44251909352366664,,,0.41403348594546063,0.47130717171050246,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.75,0.5349705617473064,,,0.5016743477151543,0.5677760891947096,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.8500000000000001,0.6413945168452666,,,0.5963370831890968,0.683187957022,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,errorbar,,0,0.95,0.7540878671375086,,,0.5629415151266602,0.8436238117874859,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,line,,0,0.0,0.0,,,,,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,line,,1,1.0,1.0,,,,,,,
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.05,0.049350000809818065,,,,,,,47.9k
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.15000000000000002,0.14916512545260963,,,,,,,6.7k
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.25,0.20731387047888122,,,,,,,3.6k
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.35000000000000003,0.263052921335394,,,,,,,2.5k
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.45,0.3197353980183058,,,,,,,1.9k
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.55,0.3707172649876119,,,,,,,1.5k
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.6500000000000001,0.44251909352366664,,,,,,,1.2k
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.75,0.5349705617473064,,,,,,,932
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.8500000000000001,0.6413945168452666,,,,,,,558
+SF05_calibration_equal_width,5,2,1,,predicted probability (equal-width bins),,text_data,,0,0.95,0.7540878671375086,,,,,,,78

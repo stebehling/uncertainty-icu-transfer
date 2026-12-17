@@ -1,0 +1,253 @@
+figure,panel,row,col,panel_title,xlabel,ylabel,element,series,point,x,y,x_low,x_high,y_low,y_high,width,height,text
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.539891,0.0,0.5377494582777812,0.5420325417222188,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.495914,1.0,0.4912661477977819,0.5005618522022182,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.49965,2.0,0.49466,0.50704,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.50188,3.0,0.50104,0.50336,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.50197,4.0,0.50116,0.5036,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.497998,5.0,0.49503469788612503,0.500961302113875,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.49788,6.0,0.4940816132113225,0.5016783867886775,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.497873,7.0,0.4941211122892235,0.5016248877107765,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,errorbar,,0,0.501484,8.0,0.49737095080243576,0.5055970491975643,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,0,0.495914,1.0,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,0,0.5,0.0,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,line,,1,0.5,1.0,,,,,,,
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,0,,0,,,,,,,Representation: negative log-density
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,1,,1,,,,,,,MC dropout: −1 × logit variance (epistemic)
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,2,,2,,,,,,,Deep ensemble: mutual information (MI)
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,3,,3,,,,,,,Deep ensemble: aleatoric part ($U_{\mathrm{alea}}$)
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,4,,4,,,,,,,Deep ensemble: predictive entropy ($U_{\mathrm{total}}$)
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,5,,5,,,,,,,MC dropout: mutual information (MI)
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,6,,6,,,,,,,MC dropout: aleatoric part ($U_{\mathrm{alea}}$)
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,7,,7,,,,,,,MC dropout: predictive entropy ($U_{\mathrm{total}}$)
+Figure_1_levels,0,0,0,"Cohort separation
+AUROC ↑",,GRU,ytick,,8,,8,,,,,,,Single model: predictive entropy
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.796382,0.0,0.7912076415027314,0.8015563584972687,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.700181,1.0,0.6877695097951002,0.7125924902048999,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.81583,2.0,0.80917,0.8246,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.88185,3.0,0.88031,0.88284,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.88188,4.0,0.88032,0.88284,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.824568,5.0,0.8207855376756805,0.8283504623243194,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.881488,6.0,0.8773188643333737,0.8856571356666264,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.881006,7.0,0.8768302009603354,0.8851817990396645,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,errorbar,,0,0.87976,8.0,0.8749600322098664,0.8845599677901336,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,0,0.700181,1.0,,,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,0,0.5,0.0,,,,,,,
+Figure_1_levels,1,0,1,"Error detection
+AUROC ↑",,,line,,1,0.5,1.0,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.047532,0.0,0.04412567733980235,0.05093832266019765,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.105847,1.0,0.10096739411739472,0.11072660588260527,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.04485,2.0,0.04194,0.04699,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.03025,3.0,0.03009,0.03049,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.03021,4.0,0.03004,0.03047,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.04282,5.0,0.04069862398143092,0.044941376018569075,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.030032,6.0,0.029617001249428388,0.03044699875057161,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.030116,7.0,0.029700982070960783,0.030531017929039218,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,errorbar,,0,0.030976,8.0,0.030467240490463322,0.03148475950953668,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,0,0.105847,1.0,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,0,0.0,0.0,,,,,,,
+Figure_1_levels,2,0,2,"Selective prediction
+E-AURC ↓",,,line,,1,0.0,1.0,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.544257,0.0,0.5385703941338584,0.5499436058661415,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.491261,1.0,0.48639920419959826,0.49612279580040175,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.51172,2.0,0.50825,0.51843,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.49501,3.0,0.49362,0.49611,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.4956,4.0,0.49421,0.4968,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.496502,5.0,0.4921603886460882,0.5008436113539118,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.491656,6.0,0.48767994959374206,0.4956320504062579,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.491913,7.0,0.48794703303546333,0.49587896696453665,,,,,
+Figure_1_levels,3,1,0,,,LSTM,errorbar,,0,0.49425,8.0,0.48960045669208685,0.4988995433079132,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,0,0.491261,1.0,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,0,0.5,0.0,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,line,,1,0.5,1.0,,,,,,,
+Figure_1_levels,3,1,0,,,LSTM,ytick,,0,,0,,,,,,,Representation: negative log-density
+Figure_1_levels,3,1,0,,,LSTM,ytick,,1,,1,,,,,,,MC dropout: −1 × logit variance (epistemic)
+Figure_1_levels,3,1,0,,,LSTM,ytick,,2,,2,,,,,,,Deep ensemble: mutual information (MI)
+Figure_1_levels,3,1,0,,,LSTM,ytick,,3,,3,,,,,,,Deep ensemble: aleatoric part ($U_{\mathrm{alea}}$)
+Figure_1_levels,3,1,0,,,LSTM,ytick,,4,,4,,,,,,,Deep ensemble: predictive entropy ($U_{\mathrm{total}}$)
+Figure_1_levels,3,1,0,,,LSTM,ytick,,5,,5,,,,,,,MC dropout: mutual information (MI)
+Figure_1_levels,3,1,0,,,LSTM,ytick,,6,,6,,,,,,,MC dropout: aleatoric part ($U_{\mathrm{alea}}$)
+Figure_1_levels,3,1,0,,,LSTM,ytick,,7,,7,,,,,,,MC dropout: predictive entropy ($U_{\mathrm{total}}$)
+Figure_1_levels,3,1,0,,,LSTM,ytick,,8,,8,,,,,,,Single model: predictive entropy
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.739037,0.0,0.7221363161174172,0.7559376838825829,,,,,
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.707221,1.0,0.6889748893777746,0.7254671106222254,,,,,
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.79342,2.0,0.77939,0.80352,,,,,
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.8845,3.0,0.88362,0.88513,,,,,
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.88449,4.0,0.88357,0.88509,,,,,
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.800304,5.0,0.7871406779335586,0.8134673220664415,,,,,
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.883896,6.0,0.8809434988962197,0.8868485011037803,,,,,
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.883504,7.0,0.880583281556811,0.8864247184431889,,,,,
+Figure_1_levels,4,1,1,,,,errorbar,,0,0.881976,8.0,0.878767630856291,0.885184369143709,,,,,
+Figure_1_levels,4,1,1,,,,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,4,1,1,,,,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,4,1,1,,,,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,4,1,1,,,,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,4,1,1,,,,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,4,1,1,,,,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,4,1,1,,,,line,,0,0.707221,1.0,,,,,,,
+Figure_1_levels,4,1,1,,,,line,,0,0.5,0.0,,,,,,,
+Figure_1_levels,4,1,1,,,,line,,1,0.5,1.0,,,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.073343,0.0,0.06484602144834789,0.08183997855165212,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.113877,1.0,0.10593073279616423,0.12182326720383578,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.05629,2.0,0.05316,0.06107,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.03336,3.0,0.03305,0.03362,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.03331,4.0,0.03298,0.03356,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.054351,5.0,0.047771456322248176,0.06093054367775182,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.033059,6.0,0.0321174145933565,0.034000585406643496,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.033103,7.0,0.032153073405974966,0.034052926594025035,,,,,
+Figure_1_levels,5,1,2,,,,errorbar,,0,0.034544,8.0,0.03344426469949174,0.03564373530050826,,,,,
+Figure_1_levels,5,1,2,,,,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,5,1,2,,,,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,5,1,2,,,,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,5,1,2,,,,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,5,1,2,,,,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,5,1,2,,,,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,5,1,2,,,,line,,0,0.113877,1.0,,,,,,,
+Figure_1_levels,5,1,2,,,,line,,0,0.0,0.0,,,,,,,
+Figure_1_levels,5,1,2,,,,line,,1,0.0,1.0,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.542671,0.0,0.5350962021803296,0.5502457978196704,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.490026,1.0,0.4869378324880564,0.49311416751194365,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.48711,2.0,0.48489,0.49017,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.49072,3.0,0.48974,0.49165,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.4902,4.0,0.4893,0.49129,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.490807,5.0,0.4869167720185218,0.4946972279814782,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.490087,6.0,0.4866806969506346,0.4934933030493654,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.490107,7.0,0.4866934994308546,0.4935205005691454,,,,,
+Figure_1_levels,6,2,0,,,Transformer,errorbar,,0,0.491172,8.0,0.4876539539659726,0.4946900460340274,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,0,0.490026,1.0,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,0,0.5,0.0,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,line,,1,0.5,1.0,,,,,,,
+Figure_1_levels,6,2,0,,,Transformer,ytick,,0,,0,,,,,,,Representation: negative log-density
+Figure_1_levels,6,2,0,,,Transformer,ytick,,1,,1,,,,,,,MC dropout: −1 × logit variance (epistemic)
+Figure_1_levels,6,2,0,,,Transformer,ytick,,2,,2,,,,,,,Deep ensemble: mutual information (MI)
+Figure_1_levels,6,2,0,,,Transformer,ytick,,3,,3,,,,,,,Deep ensemble: aleatoric part ($U_{\mathrm{alea}}$)
+Figure_1_levels,6,2,0,,,Transformer,ytick,,4,,4,,,,,,,Deep ensemble: predictive entropy ($U_{\mathrm{total}}$)
+Figure_1_levels,6,2,0,,,Transformer,ytick,,5,,5,,,,,,,MC dropout: mutual information (MI)
+Figure_1_levels,6,2,0,,,Transformer,ytick,,6,,6,,,,,,,MC dropout: aleatoric part ($U_{\mathrm{alea}}$)
+Figure_1_levels,6,2,0,,,Transformer,ytick,,7,,7,,,,,,,MC dropout: predictive entropy ($U_{\mathrm{total}}$)
+Figure_1_levels,6,2,0,,,Transformer,ytick,,8,,8,,,,,,,Single model: predictive entropy
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.757748,0.0,0.7442014391707498,0.7712945608292502,,,,,
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.832827,1.0,0.822221672751137,0.843432327248863,,,,,
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.87163,2.0,0.86842,0.87235,,,,,
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.89169,3.0,0.89082,0.89339,,,,,
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.8917,4.0,0.89091,0.89342,,,,,
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.852425,5.0,0.8466263603160724,0.8582236396839276,,,,,
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.888388,6.0,0.8815196619021123,0.8952563380978876,,,,,
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.888368,7.0,0.8814949520525217,0.8952410479474784,,,,,
+Figure_1_levels,7,2,1,,,,errorbar,,0,0.889806,8.0,0.8826348446165221,0.8969771553834779,,,,,
+Figure_1_levels,7,2,1,,,,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,7,2,1,,,,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,7,2,1,,,,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,7,2,1,,,,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,7,2,1,,,,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,7,2,1,,,,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,7,2,1,,,,line,,0,0.832827,1.0,,,,,,,
+Figure_1_levels,7,2,1,,,,line,,0,0.5,0.0,,,,,,,
+Figure_1_levels,7,2,1,,,,line,,1,0.5,1.0,,,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.066849,0.0,0.05900910288364931,0.07468889711635071,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.048827,1.0,0.04594405055717656,0.05170994944282344,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.03654,2.0,0.03603,0.03789,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.03078,3.0,0.03066,0.03096,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.03076,4.0,0.03063,0.03094,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.042317,5.0,0.04010695654356843,0.04452704345643157,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.031296,6.0,0.030741718193998756,0.03185028180600124,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.031306,7.0,0.03075473162914602,0.03185726837085398,,,,,
+Figure_1_levels,8,2,2,,,,errorbar,,0,0.030962,8.0,0.030491298628155812,0.03143270137184419,,,,,
+Figure_1_levels,8,2,2,,,,line,,0,0.0,1.5,,,,,,,
+Figure_1_levels,8,2,2,,,,line,,1,1.0,1.5,,,,,,,
+Figure_1_levels,8,2,2,,,,line,,0,0.0,4.5,,,,,,,
+Figure_1_levels,8,2,2,,,,line,,1,1.0,4.5,,,,,,,
+Figure_1_levels,8,2,2,,,,line,,0,0.0,7.5,,,,,,,
+Figure_1_levels,8,2,2,,,,line,,1,1.0,7.5,,,,,,,
+Figure_1_levels,8,2,2,,,,line,,0,0.048827,1.0,,,,,,,
+Figure_1_levels,8,2,2,,,,line,,0,0.0,0.0,,,,,,,
+Figure_1_levels,8,2,2,,,,line,,1,0.0,1.0,,,,,,,
