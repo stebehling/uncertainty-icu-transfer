@@ -101,7 +101,7 @@ FIGURE_NUMBERS = {
     "levels": "1",                       # the uncertainty measures on the three levels
     "deferral": "2",                     # deferral per architecture: a-c eICU-CRD as a whole, d-f single hospitals
     "class_positions": "3",              # the single hospitals in the representation of the model
-    "hospitals": "4",                    # correlations across the hospitals, five panels
+    "hospitals": "4",                    # uncertainty, shift and errors by class across the hospitals, four panels
     "deferral_per_100_patients": "5",    # schematic: deferral per 100 patients
     "prediction_distribution": "S1",
     "cohort_separation": "S2",
@@ -114,6 +114,7 @@ FIGURE_NUMBERS = {
     "validation_curves": "S9",
     "calibration": "S10",                # calibration before and after transfer
     "signal_distributions": "S11",       # distributions of the uncertainty measures in both cohorts
+    "loss_of_discrimination": "S12",     # change in discrimination against the position of the hospitals, three panels
 }
 
 

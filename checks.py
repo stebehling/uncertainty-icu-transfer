@@ -92,9 +92,10 @@ from data import prepare_eicu  # noqa: E402
 #   S9 eICU-CRD preparation: the hourly rules and the Glasgow Coma Scale from all charted
 #      sources, on constructed stays (the self-test of data/prepare_eicu.py)
 #   S10 single hospitals: naming and selection of hospitals, bootstrap draws, deferral
-#      curve and Spearman interval (the self-test of hospitals.py); position of a cohort in
-#      the representation of the trained GRU; the vertical axis shared by the panels of the
-#      class-position figure; the three hospital figures are drawn from the shipped tables
+#      curve, Spearman interval and errors by class (the self-test of hospitals.py); position
+#      of a cohort in the representation of the trained GRU; the vertical axis shared by the
+#      panels of the class-position figure; the four hospital figures are drawn from the
+#      shipped tables
 #   S11 error types under deferral: false alarms and missed deaths among the deferred
 #      patients on a constructed case and on synthetic predictions; rounding of the shares
 #      of the schematic "Deferral per 100 patients" (half up, largest remainder)
@@ -339,7 +340,7 @@ def main_smoke(argv=None):
         try:
             figures.main(["--tables", str(shipped), "--out", tmp])
             drawn = sorted(os.path.basename(f) for f in glob.glob(os.path.join(tmp, "*.png")))
-            check("figures.py draws the three hospital figures from the shipped tables", len(drawn) == 3, ", ".join(drawn))
+            check("figures.py draws the four hospital figures from the shipped tables", len(drawn) == 4, ", ".join(drawn))
         except SystemExit as ex:
             check("figures.py draws the hospital figures from the shipped tables", False, str(ex))
 

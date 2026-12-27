@@ -13,7 +13,7 @@ What it is for
     separation), level 2 (error detection) and level 3. One stage writes which errors the
     deferral captures (false alarms, missed deaths) and the numbers of the schematic
     "Deferral per 100 patients". The last two stages write the results for single eICU-CRD
-    hospitals and draw the three figures on them.
+    hospitals and draw the four figures on them.
     The classification threshold is 0.1288.
 Reads
     The raw PhysioNet tables (--data only); config.DATASET_MIMIC, config.DATASET_EICU,
@@ -250,8 +250,8 @@ def main():
     ap.add_argument("--hospitals", action="store_true",
                     help="results for single eICU-CRD hospitals (needs EICU_DIR for the hospital of each stay; "
                          "after --caches and --signals)")
-    ap.add_argument("--figures", action="store_true", help=f"draw {config.figure_label('deferral', 'd-f')}, {config.figure_label('class_positions')} "
-                    f"and {config.figure_label('hospitals')} from the hospital tables")
+    ap.add_argument("--figures", action="store_true", help=f"draw {config.figure_label('deferral', 'd-f')}, {config.figure_label('class_positions')}, "
+                    f"{config.figure_label('hospitals')} and {config.figure_label('loss_of_discrimination')} from the hospital tables")
     ap.add_argument("--all", action="store_true",
                     help="check inputs, search every family whose hyperparameters are missing, train all seeds, "
                          "caches, signals, mc, evaluate, ensembles, performance, levels, tables, deferral errors, "

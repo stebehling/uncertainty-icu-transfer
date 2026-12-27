@@ -13,8 +13,11 @@ What it is for
       - the position of the hospital in the representation of the model (the input of the
         output layer): along the decision direction w, orthogonal to it, and the distance
         between non-survivors and survivors along w,
+      - the errors by class, without deferral and after deferral: survivors with a false
+        alarm, non-survivors who were missed, and all misclassified patients (only the
+        family config.HOSPITAL_POSITION_FAMILY),
       - Spearman correlations of these quantities across the hospitals.
-    The outputs are the values behind the three hospital figures; figures.py draws them.
+    The outputs are the values behind the four hospital figures; figures.py draws them.
 Reads
     EICU_DIR/patient                      hospital of each stay (credentialed PhysioNet
                                           access; patient-level, local only)
@@ -34,6 +37,9 @@ Writes
                                     that are the same for every hospital
       hospital_common_axis.csv      share of the variance orthogonal to w that lies along
                                     the second of these axes
+      hospital_errors_by_class.csv  false alarms, missed deaths and all errors per hospital,
+                                    without deferral and after deferral, in whole percent
+      hospital_errors_summary.csv   medians and counts of these errors across the hospitals
       hospital_correlations.csv     Spearman correlations across the hospitals
 Checks
     Every stay ID of the tensor is found exactly once in the patient table, and the label
@@ -41,6 +47,7 @@ Checks
     seed. The rank-based AUROC used in the bootstrap equals scikit-learn's AUROC. The
     deferral curve equals the risk-coverage curve of evaluation.py on their common grid.
     The output layer applied to the stored representations gives the stored predictions.
+    False alarms and missed deaths add up to all errors, without deferral and after it.
     Any failure aborts before a file is written.
 How to run
     python hospitals.py --self-test       (seconds, synthetic data, no files needed)
@@ -82,7 +89,7 @@ from evaluation import COVERAGE_GITTER, _risk_coverage  # noqa: E402
 # fit, ood_auroc = AUROC for telling two sets of stays apart, COVERAGE_GITTER = grid of
 # coverage values, _risk_coverage = risk-coverage curve.
 
-VERSION = "2.0 / 2026-12-17"
+VERSION = "2.1 / 2026-12-26"
 ALL_EICU = "eICU_all"                     # name of the unit "all eICU-CRD stays"
 INTERNAL_TEST = "MIMIC_internal_test"     # name of the unit "internal test set"
 HOSPITAL_MEDIAN = "hospitals_median"      # name of the median curve across hospitals
@@ -94,6 +101,20 @@ DEFERRED = np.round(np.linspace(0.0, 1.0, 201), 6)
 DEFERRED = DEFERRED[DEFERRED <= 0.98 + 1e-9]
 DEFERRED_REPORTED = 0.20                  # the text reports the error rate at 20% deferred
 POSITION_SEED = 42                        # seed model whose class positions are written and drawn
+# Errors by class: columns of hospital_errors_by_class.csv, each with the key under which
+# fehler_je_klasse() and unit_errors() return the value. The first three are without
+# deferral, the last three after deferral of the share DEFERRED_REPORTED. The denominator is
+# always the number of all survivors, of all non-survivors or of all stays of the hospital.
+# errors_share_of_patients is the error_rate of hospital_metrics.csv.
+ERRORS_BY_CLASS = {
+    "false_alarms_share_of_survivors": "FA0",
+    "missed_deaths_share_of_non_survivors": "MD0",
+    "errors_share_of_patients": "E0",
+    "false_alarms_share_of_survivors_at_20pct_deferred": "FA20",
+    "missed_deaths_share_of_non_survivors_at_20pct_deferred": "MD20",
+    "errors_share_of_patients_at_20pct_deferred": "E20",
+}
+KL_STELLEN = 2                            # decimals of a rate per hospital as a share: 2 = whole percent
 
 
 # ------------------------------------------------------------------ utilities
@@ -435,6 +456,81 @@ def unit_deferral(data, rows):
     return np.mean(curves, axis=0), int(remaining.min())
 
 
+# ------------------------------------------------------------- errors by class
+# The next three functions are taken over unchanged from the analysis script that produced
+# panels c and d of the correlation figure; only their docstrings are new. Their German
+# names and keys stay: fehler_je_klasse = errors by class, klassen_groessen = quantities by
+# class, runde_raten = round rates. FA = false alarms, MD = missed deaths; 0 = without
+# deferral, 20 = after deferral. e = error label, n_rest = number of remaining stays,
+# n_ueb / n_ver = number of survivors / non-survivors, klasse = class, Es = error rate per
+# seed model, R = share removed by deferral, S = share of all errors.
+def fehler_je_klasse(e, y, rate_fp, rate_fn, n_rest):
+    """Errors by class for one seed model and one hospital. e: error label per stay (0/1),
+    y: outcome (1 = died), rate_fp and rate_fn: false alarms and missed deaths among the
+    n_rest remaining stays, as a share of these stays. In all four rates the denominator is
+    the number of all survivors or of all non-survivors of the hospital."""
+    n_ueb, n_ver = int(np.sum(y == 0)), int(np.sum(y == 1))
+    return {"FA0": float(np.sum(e[y == 0])) / n_ueb, "MD0": float(np.sum(e[y == 1])) / n_ver,
+            "FA20": float(rate_fp) * n_rest / n_ueb, "MD20": float(rate_fn) * n_rest / n_ver}
+
+
+def klassen_groessen(x):
+    """Means over the seed models; ratios are ratios of these means. x["klasse"]: values per
+    seed model from fehler_je_klasse; x["fp"], x["Es"]: false alarms and all errors as a
+    share of all stays (column 0 = without deferral). Returns FA0, MD0, FA20, MD20, the
+    share of the false alarms (R_FA) and of the missed deaths (R_MD) that deferral removes,
+    and the share of false alarms among all errors without deferral (S_FA)."""
+    m = {n_: x["klasse"][n_].mean() for n_ in ("FA0", "MD0", "FA20", "MD20")}
+    return dict(m, R_FA=1.0 - m["FA20"] / m["FA0"], R_MD=1.0 - m["MD20"] / m["MD0"], S_FA=x["fp"][:, 0].mean() / x["Es"][:, 0].mean())
+
+
+def runde_raten(v):
+    """Round rates to KL_STELLEN decimals, a value at the midpoint upwards (numpy.round
+    decides there by the last bit of the floating-point number)."""
+    z = 10.0 ** KL_STELLEN
+    return np.floor(np.asarray(v, dtype=np.float64) * z + 0.5 + 1e-9) / z
+
+
+def unit_errors(data, rows):
+    """Errors of one hospital for each seed model, without deferral and after the share
+    DEFERRED_REPORTED of its stays with the highest predictive entropy is deferred. rows:
+    positions of the stays in the eICU-CRD cohort. The stays are ordered and the number of
+    remaining stays is set as in deferral_curve().
+
+    Returns a dict with the layout that klassen_groessen() reads. The first axis of every
+    array is "seed model":
+        klasse[key]   FA0, MD0, FA20, MD20 from fehler_je_klasse()
+        fp, Es        false alarms and all errors as a share of all stays, without deferral
+                      (arrays with one column)
+        E20           errors among the remaining stays as a share of all stays
+        alarm_rate    share of the stays with a predicted risk above the threshold"""
+    y = data["y"]["eicu"][rows]
+    at = np.array([DEFERRED_REPORTED])
+    out = {"klasse": {k: [] for k in ("FA0", "MD0", "FA20", "MD20")}, "fp": [], "Es": [], "E20": [], "alarm_rate": []}
+    for s in range(len(config.SEEDS)):
+        p, score = data["p"]["eicu"][s][rows], data["stored"]["eicu"][s][rows]
+        alarm = (p > config.THRESHOLD).astype(int)
+        e = (alarm != y).astype(int)
+        rate_fp, remaining = deferral_curve(score, e * (y == 0), at)
+        rate_fn, _ = deferral_curve(score, e * (y == 1), at)
+        rate_all, _ = deferral_curve(score, e, at)
+        n_rest = int(remaining[0])
+        rates = fehler_je_klasse(e, y, rate_fp[0], rate_fn[0], n_rest)
+        # false alarms and missed deaths must add up to all errors, without and after deferral
+        gaps = (rates["FA0"] * np.sum(y == 0) + rates["MD0"] * np.sum(y == 1) - e.sum(),
+                rates["FA20"] * np.sum(y == 0) + rates["MD20"] * np.sum(y == 1) - rate_all[0] * n_rest)
+        if max(abs(float(g)) for g in gaps) > 1e-6:
+            abort("false alarms and missed deaths do not add up to all errors")
+        for k in out["klasse"]:
+            out["klasse"][k].append(rates[k])
+        out["fp"].append([float(np.sum(e[y == 0])) / len(y)])
+        out["Es"].append([float(e.mean())])
+        out["E20"].append(float(rate_all[0]) * n_rest / len(y))
+        out["alarm_rate"].append(float(alarm.mean()))
+    return {"klasse": {k: np.asarray(v, dtype=np.float64) for k, v in out["klasse"].items()},
+            **{k: np.asarray(out[k], dtype=np.float64) for k in ("fp", "Es", "E20", "alarm_rate")}}
+
+
 # ----------------------------------------------------------------- self-test
 def self_test():
     """Test the functions on synthetic data (no files needed). Every expectation is printed
@@ -458,6 +554,14 @@ def self_test():
     rho, low, high = spearman_with_interval(x, x + rng.normal(size=41))
     values = np.concatenate([rng.normal(0, 1, 300), rng.normal(2, 1, 100)])
     labels = np.repeat([0, 1], [300, 100])
+    # Five stays at the threshold 0.1288: two false alarms (risk 0.5 and 0.2, survived), one
+    # missed death (risk 0.05, died) and two correct predictions. One stay in five is
+    # deferred: the one with the highest entropy (risk 0.5). Every seed model predicts the same.
+    p5, y5 = np.array([0.5, 0.2, 0.05, 0.01, 0.9]), np.array([0, 0, 1, 0, 1])
+    five = {"y": {"eicu": y5}, "p": {"eicu": np.tile(p5, (len(config.SEEDS), 1))},
+            "stored": {"eicu": np.tile(U.binaere_entropie(p5), (len(config.SEEDS), 1))}}
+    x5 = unit_errors(five, np.arange(5))
+    g5 = klassen_groessen(x5)
     expectations = [
         ("hospitals are named by size: K01 has 700 stays, K02 has 500, K03 has 150",
          [len(h["rows"]) for h in hospitals] == [700, 500, 150] and [h["name"] for h in hospitals] == ["K01", "K02", "K03"]),
@@ -472,6 +576,14 @@ def self_test():
         ("bootstrap draws differ between hospitals", not np.array_equal(bootstrap_draws(50, 3)[0], bootstrap_draws(50, 4)[0])),
         ("the Spearman interval contains the estimate", low <= rho <= high),
         ("the pooled standard deviation is close to 1 and the midpoint close to 1", abs(pooled_sd(values, labels) - 1) < 0.15 and abs(class_midpoint(values, labels) - 1) < 0.2),
+        ("errors by class without deferral: false alarms in 2 of 3 survivors, 1 of 2 non-survivors missed",
+         abs(g5["FA0"] - 2 / 3) < 1e-12 and abs(g5["MD0"] - 0.5) < 1e-12 and abs(float(x5["Es"][:, 0].mean()) - 0.6) < 1e-12),
+        ("errors by class after deferral: one false alarm and one missed death remain, 2 of 5 stays",
+         abs(g5["FA20"] - 1 / 3) < 1e-12 and abs(g5["MD20"] - 0.5) < 1e-12 and abs(float(x5["E20"].mean()) - 0.4) < 1e-12),
+        ("deferral removes half of the false alarms and no missed death; 2 of 3 errors are false alarms; 3 of 5 stays above the threshold",
+         abs(g5["R_FA"] - 0.5) < 1e-12 and abs(g5["R_MD"]) < 1e-12 and abs(g5["S_FA"] - 2 / 3) < 1e-12
+         and abs(float(x5["alarm_rate"].mean()) - 0.6) < 1e-12),
+        ("rates are rounded to whole percent, a half upwards", [float(v) for v in runde_raten([0.125, 0.0049, 0.115, 0.3])] == [0.13, 0.0, 0.12, 0.3]),
     ]
     failed = [name for name, ok in expectations if not bool(ok)]
     for name, ok in expectations:
@@ -483,7 +595,7 @@ def self_test():
 
 # ---------------------------------------------------------------------- main
 def main(argv=None):
-    """Compute all hospital results and write the seven tables. Returns 0 on success."""
+    """Compute all hospital results and write the nine tables. Returns 0 on success."""
     ap = argparse.ArgumentParser(description="Results for single eICU-CRD hospitals (aggregates under pseudonyms).")
     ap.add_argument("--eicu-dir", default=str(config.EICU_DIR),
                     help="folder with the eICU-CRD tables (default: config.EICU_DIR / env EICU_DIR)")
@@ -508,6 +620,7 @@ def main(argv=None):
     units = [(h["name"], h["rows"]) for h in analysed] + [(ALL_EICU, None)]
 
     metrics, curves, positions, class_positions, correlations, axis_rows = [], [], [], [], [], []
+    error_rows, error_summary = [], []
     for family in config.BASE_FAMILIES:
         t0 = time.time()
         label = config.LABELS[family]
@@ -525,7 +638,7 @@ def main(argv=None):
         if gap > 1e-6:
             abort(f"{label}: deferral curve and risk-coverage curve differ by {gap:.2e}")
 
-        per_seed = {}                                     # unit -> measures per seed model
+        per_seed, errors = {}, {}                         # unit -> measures per seed model, hospital -> errors per seed model
         for name, rows in units:
             m = per_seed[name] = unit_measures(data, rows)
             rate, fewest = unit_deferral(data, rows)
@@ -549,6 +662,10 @@ def main(argv=None):
                         "relative_error_rate_at_20pct_deferred": float(rate[i20] / rate[0])})
             metrics.append(row)
             if rows is not None:
+                errors[name] = unit_errors(data, rows)
+                gap = abs(float(errors[name]["Es"][:, 0].mean()) - row["error_rate"])
+                if gap > 1e-12:
+                    abort(f"{label}, {name}: the error rate of the errors by class differs from the deferral curve by {gap:.2e}")
                 for d, r in zip(DEFERRED, rate):
                     curves.append({"architecture": label, "unit": name, "deferred_share": float(d),
                                    "error_rate_remaining": float(r), "remaining_errors_share": float(r * np.round(1.0 - d, 6))})
@@ -566,7 +683,9 @@ def main(argv=None):
         # Spearman correlations across the hospitals
         names = [h["name"] for h in analysed]
         seed_values = {k: np.array([per_seed[n][k] for n in names]) for k in per_seed[names[0]]}     # (hospital, seed)
-        panel = {letter: config.figure_label("hospitals", letter) for letter in "abcde"}      # column shown_in
+        seed_values["error_rate"] = np.array([errors[n]["Es"][:, 0] for n in names])
+        panel = {letter: config.figure_label("hospitals", letter) for letter in "abcd"}       # column shown_in
+        lost = {letter: config.figure_label("loss_of_discrimination", letter) for letter in "abc"}
         pairs = [("auroc_minus_internal_test", "cohort_separation_entropy", panel["a"]),
                  ("auroc_minus_internal_test", "cohort_separation_density", panel["a"])]
         if with_positions:
@@ -577,7 +696,7 @@ def main(argv=None):
                     axis_rows = [{"quantity": "seed", "value": seed}, {"quantity": "dimensions", "value": len(axis["u"])},
                                  {"quantity": "variance_share", "value": axis["variance_share"]}]
                 # the internal test set itself: only its class distance is defined (the
-                # dotted reference line in panel c of the correlation figure)
+                # dotted reference line in panel a of the figure on the loss of discrimination)
                 x_test = (frame_s["h"]["test"] @ frame_s["w_hat"] - frame_s["origin"]) / frame_s["sd"]
                 positions.append({"architecture": label, "unit": INTERNAL_TEST, "seed": seed,
                                   "shift_along_w": float("nan"), "shift_orthogonal_to_w": float("nan"),
@@ -611,11 +730,37 @@ def main(argv=None):
             log(f"{label}: output layer applied to the stored representations reproduces the stored predictions "
                 f"(largest difference {worst:.4f})")
             targets = ("cohort_separation_entropy", "cohort_separation_density", "auroc_minus_internal_test")
-            shown = {"class_distance_along_w": panel["c"], "shift_orthogonal_to_w": panel["d"], "shift_along_w": panel["e"]}
+            shown = {"class_distance_along_w": lost["a"], "shift_orthogonal_to_w": lost["b"], "shift_along_w": lost["c"]}
             for k in ("shift_along_w", "shift_orthogonal_to_w", "class_distance_along_w"):
                 for target in targets:
                     where = shown[k] if target == "auroc_minus_internal_test" else (panel["b"] if k == "shift_along_w" else "not drawn")
                     pairs.append((k, target, where))
+            # errors by class: means over the seed models; a rate is written in whole percent,
+            # the correlations use the unrounded values
+            by_class = {n: klassen_groessen(errors[n]) for n in names}
+            if min(min(g["FA0"], g["MD0"]) for g in by_class.values()) <= 0.0:
+                abort(f"{label}: a hospital without false alarms or without missed deaths; the share removed by deferral is not defined")
+            for i, (column, key) in enumerate(ERRORS_BY_CLASS.items()):
+                seed_values[column] = np.array([errors[n]["Es"][:, 0] if key == "E0" else errors[n][key] if key == "E20"
+                                                else errors[n]["klasse"][key] for n in names])
+                pairs.append(("shift_along_w", column, panel["c" if i < 3 else "d"]))
+            for n in names:
+                means = {**by_class[n], "E0": errors[n]["Es"][:, 0].mean(), "E20": errors[n]["E20"].mean()}
+                error_rows.append({"architecture": label, "unit": n,
+                                   **{column: float(runde_raten(means[key])) for column, key in ERRORS_BY_CLASS.items()}})
+            share = {k: np.array([by_class[n][k] for n in names]) for k in ("S_FA", "R_FA", "R_MD")}
+            alarm_rate = np.array([errors[n]["alarm_rate"].mean() for n in names])
+            error_summary = [
+                {"quantity": "hospitals", "value": len(names)},
+                {"quantity": "deferred_share", "value": DEFERRED_REPORTED},
+                {"quantity": "median_false_alarms_share_of_errors", "value": float(runde_raten(np.median(share["S_FA"])))},
+                {"quantity": "median_false_alarms_removed_by_deferral", "value": float(runde_raten(np.median(share["R_FA"])))},
+                {"quantity": "median_missed_deaths_removed_by_deferral", "value": float(runde_raten(np.median(share["R_MD"])))},
+                {"quantity": "hospitals_with_larger_share_of_false_alarms_removed", "value": int(np.sum(share["R_FA"] > share["R_MD"]))},
+                {"quantity": "hospitals_with_alarm_rate_above_deferred_share", "value": int(np.sum(alarm_rate > DEFERRED_REPORTED))}]
+        pairs += [("cohort_separation_entropy", "error_rate", "not drawn"), ("cohort_separation_density", "error_rate", "not drawn")]
+        if with_positions:
+            pairs.append(("cohort_separation_entropy", "missed_deaths_share_of_non_survivors", "not drawn"))
         for a, b, where in pairs:
             rho, low, high = spearman_with_interval(seed_values[a].mean(axis=1), seed_values[b].mean(axis=1))
             by_seed = np.array([spearman(seed_values[a][:, s], seed_values[b][:, s]) for s in range(len(config.SEEDS))])
@@ -632,8 +777,10 @@ def main(argv=None):
     pd.DataFrame(positions).to_csv(out / "hospital_positions.csv", index=False)
     pd.DataFrame(class_positions).to_csv(out / "hospital_class_positions.csv", index=False)
     pd.DataFrame(axis_rows, dtype=object).to_csv(out / "hospital_common_axis.csv", index=False)
+    pd.DataFrame(error_rows).to_csv(out / "hospital_errors_by_class.csv", index=False)
+    pd.DataFrame(error_summary, dtype=object).to_csv(out / "hospital_errors_summary.csv", index=False)
     pd.DataFrame(correlations).to_csv(out / "hospital_correlations.csv", index=False)
-    log(f"written: seven tables in {out}  ({(time.time() - t_start) / 60:.1f} min)")
+    log(f"written: nine tables in {out}  ({(time.time() - t_start) / 60:.1f} min)")
     return 0
 
 

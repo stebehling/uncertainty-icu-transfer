@@ -1,0 +1,8 @@
+quantity,value
+hospitals,41
+deferred_share,0.2
+median_false_alarms_share_of_errors,0.77
+median_false_alarms_removed_by_deferral,0.92
+median_missed_deaths_removed_by_deferral,0.02
+hospitals_with_larger_share_of_false_alarms_removed,41
+hospitals_with_alarm_rate_above_deferred_share,26

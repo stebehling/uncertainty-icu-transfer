@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "Evaluating uncertainty for detecting performance loss and guiding deferral after model transfer between hospital systems"
+title: "Prediction-time uncertainty flags individual errors but not performance loss when clinical AI models move between hospitals"
 authors:
   - family-names: Behling
     given-names: Stefan
-version: 2.0.0
-date-released: 2026-12-17
+version: 2.1.0
+date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/stebehling/uncertainty-icu-transfer"
